@@ -1,0 +1,19 @@
+display_name: "耕地质量监测评价招投标商机雷达"
+display_name_en: "Farmland Quality Monitoring and Evaluation Radar"
+short_description: "发现耕地质量监测评价商机，核验评价体系归属、监测点与样点数量、检测指标与CMA/CNAS资质、评价单元面积与验收要求"
+description: "查询以耕地质量监测评价（耕地质量等级评价与等别评定、耕地质量监测点布设与运行维护、耕地土壤调查采样与检测化验、退化耕地与障碍因素评价、耕地质量数据库与上图入库、成果报告与专家评审验收）为标的的招标、中标、意向与变更公告。按类别、地区、时间、金额与主体筛选；默认全国近30天第1页，分析默认近6个月采样。区分监测点建设与运维、调查采样与检测、等级评价与成果编制、数据平台与信息化四类形态；仅写「耕地质量」「耕地保护」「土壤调查」而未披露是监测评价技术服务，还是高标准农田工程施工、土地整治复垦施工、土壤污染调查与修复、墒情农情监测、农资采购、环评与安评等品类的，标「耕地质量标的待核验」；未披露监测点与样点数量、检测指标与CMA/CNAS资质、评价指标体系与等级标准、评价单元面积、成果与验收要求的标「评价范围待核验」。点位、样点、指标、资质与计价以公告原文为准，不预设检测机构与等级，不评价优劣，不代为投标。排除高标准农田与土地整治施工、土壤污染调查修复、墒情农情与病虫害监测、农资采购、农产品检测、环评安评绩效评价、测绘登记、占补平衡指标交易。"
+default_prompt: "使用 $cultivated-land-quality-monitoring-evaluation-tender-radar 查找耕地质量监测评价商机，并依据公告核验评价体系归属、监测点与样点数量、检测指标与资质、评价单元面积与验收要求。"
+examples_zh:
+  - "查全国近30天耕地质量监测评价项目的招标公告，先看第1页。"
+  - "核验这份公告是否写明评价体系归属、监测点与样点数量、检测指标与CMA/CNAS资质、评价单元面积和验收要求。"
+  - "分析近6个月耕地质量等级评价与等别评定公告的地区分布，区分监测点建设运维、调查采样检测、等级评价与成果编制、数据平台信息化，说明样本范围与限制。"
+examples_en:
+  - "Find farmland quality monitoring and evaluation tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this notice states which grading system applies, monitoring site and sample counts, lab indicators, CMA/CNAS scope, evaluation unit area and acceptance requirements."
+  - "Analyze the regional distribution of farmland quality grading and rating notices over the last six months, separating site setup and upkeep, sampling and lab testing, grading and reporting, and data platforms, and state the sample limits."
+interface:
+  display_name: "耕地质量监测评价招投标商机雷达"
+  short_description: "发现耕地质量监测评价商机，核验评价体系归属、监测点与样点数量、检测指标与CMA/CNAS资质、评价单元面积与验收要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $cultivated-land-quality-monitoring-evaluation-tender-radar 查找并核验耕地质量监测评价商机。"
